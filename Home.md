@@ -1,1 +1,1 @@
-Welcome to the book-tracker wiki!
+Welcome to the Dewey wiki!
